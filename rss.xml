@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Lolipop's Studio | RSS Feed]]></title><description><![CDATA[Homepage and blog of Lolipop, share my thoughts about software development & AI technology.]]></description><link>https://blog.towind.cn</link><generator>GatsbyJS</generator><lastBuildDate>Sun, 06 Dec 2026 09:37:57 GMT</lastBuildDate><item><title><![CDATA[我是如何使用 ChatGPT 生成令我满意的 AI 照片的]]></title><description><![CDATA[介绍我自己，不知道从何时起染上了互联网屯屯鼠癖，喜好将遇到的好看插画与摄影作品存储下来，上传到云盘。虽则自己几乎不会再回头欣赏自己存过的图片，但只是下载、保存这个过程，以及过程中映入眼帘的片刻关于美的阐释，就足以让我感到喜悦了。而正因为时时刻刻都有新的“松果”等我搬到“树洞”里去，我也就能够每天都感受到类似的期待与惊喜。 2026 年真可谓 AI 进步幅度最大的一年，以 ChatGPT…]]></description><link>https://blog.towind.cn/posts/ai-generate-photos-with-chatgpt/</link><guid isPermaLink="false">ai-generate-photos-with-chatgpt</guid><category><![CDATA[人工智能]]></category><pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate><enclosure url="https://blog.towind.cn/static/ccefc8831b471d1f0241ee582c3a404c/banner.png" length="2041610" type="image/png"/><content:encoded><![CDATA[
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Lolipop's Studio | RSS Feed]]></title><description><![CDATA[Homepage and blog of Lolipop, share my thoughts about software development & AI technology.]]></description><link>https://blog.towind.cn</link><generator>GatsbyJS</generator><lastBuildDate>Sun, 06 Dec 2026 11:37:12 GMT</lastBuildDate><item><title><![CDATA[我是如何使用 ChatGPT 生成令我满意的 AI 照片的]]></title><description><![CDATA[介绍我自己，不知道从何时起染上了互联网屯屯鼠癖，喜好将遇到的好看插画与摄影作品存储下来，上传到云盘。虽则自己几乎不会再回头欣赏自己存过的图片，但只是下载、保存这个过程，以及过程中映入眼帘的片刻关于美的阐释，就足以让我感到喜悦了。而正因为时时刻刻都有新的“松果”等我搬到“树洞”里去，我也就能够每天都感受到类似的期待与惊喜。 2026 年真可谓 AI 进步幅度最大的一年，以 ChatGPT…]]></description><link>https://blog.towind.cn/posts/ai-generate-photos-with-chatgpt/</link><guid isPermaLink="false">ai-generate-photos-with-chatgpt</guid><category><![CDATA[人工智能]]></category><pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate><enclosure url="https://blog.towind.cn/static/ccefc8831b471d1f0241ee582c3a404c/banner.png" length="2041610" type="image/png"/><content:encoded><![CDATA[
 介绍我自己，不知道从何时起染上了互联网屯屯鼠癖，喜好将遇到的好看插画与摄影作品存储下来，上传到云盘。虽则自己几乎不会再回头欣赏自己存过的图片，但只是下载、保存这个过程，以及过程中映入眼帘的片刻关于美的阐释，就足以让我感到喜悦了。而正因为时时刻刻都有新的“松果”等我搬到“树洞”里去，我也就能够每天都感受到类似的期待与惊喜。
 
 2026 年真可谓 AI 进步幅度最大的一年，以 ChatGPT 为首的图片生成模型的能力已经抵达了我的审美舒适区，最近的闲暇时间，我就热衷于研究图片生成技术，看看怎样能得到我满意的生成结果。
@@ -238,7 +238,11 @@ ChatGPT 教给我的焚诀是：
 
 探索的过程也并非一帆风顺的，面对复杂的服装服设或是与人物融合到一起的背景时，AI 还是容易犯错误，而且不断抽卡或开新的会话都无济于事。补充参考图，必要时添加自己的理解来减少 AI 自由发挥的空间，对于生成质量合格的图片来说尤为关键。但这也意味着要根据实际情况增减改删提示词，没法找到一个尽善尽美的文案解决所有问题。
 
-但是，当某一回 AI 真的跑出来一张让自己感叹惊呼😮的作品时，你也会情不自禁地鼓起掌来（像我一样）。这大抵就是摆弄这一技术的醍醐味所在吧。
+实际上，可能一开始也没必要特意准备完整的提示词。AI 在工作的过程中，自然会生成一套提示词，然后自己来调用它来执行生图任务：
+
+![你自己看着办](./ai-generate-photos-with-chatgpt/simple-generate.png)
+
+效果跟完备的提示词比起来似乎并不逊色？嘛，毕竟我的提示词也是它生成的，经过我挑选、删减后才成了现在的样子。
 
 ## 想要更多
 
@@ -250,6 +254,8 @@ ChatGPT 教给我的焚诀是：
 - 用多个角色，替换目标摄影照片上的多个人物。女孩就得多贴贴🥰，百合是对的。
 - 用真人还原作品名场面。“你这个人，满脑子都只想着自己呢😒。”
 - 制作让人有所感受的摄影艺术作品。用人物作点缀，成为关于美永恒命题✒️的一部分。
+
+当某一回 AI 真的跑出来一张让自己感叹惊呼😮的作品时，你也会情不自禁地鼓起掌来（像我一样）。这大抵就是摆弄这一技术的醍醐味所在吧。
 
 ## 然后是什么
 
