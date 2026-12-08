@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Lolipop's Studio | RSS Feed]]></title><description><![CDATA[Homepage and blog of Lolipop, share my thoughts about software development & AI technology.]]></description><link>https://blog.towind.cn</link><generator>GatsbyJS</generator><lastBuildDate>Sun, 06 Dec 2026 12:16:34 GMT</lastBuildDate><item><title><![CDATA[我是如何使用 ChatGPT 生成令我满意的 AI 照片的]]></title><description><![CDATA[介绍我自己，不知道从何时起染上了互联网屯屯鼠癖，喜好将遇到的好看插画与摄影作品存储下来，上传到云盘。虽则自己几乎不会再回头欣赏自己存过的图片，但只是下载、保存这个过程，以及过程中映入眼帘的片刻关于美的阐释，就足以让我感到喜悦了。而正因为时时刻刻都有新的“松果”等我搬到“树洞”里去，我也就能够每天都感受到类似的期待与惊喜。 2026 年真可谓 AI 进步幅度最大的一年，以 ChatGPT…]]></description><link>https://blog.towind.cn/posts/ai-generate-photos-with-chatgpt/</link><guid isPermaLink="false">ai-generate-photos-with-chatgpt</guid><category><![CDATA[人工智能]]></category><pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate><enclosure url="https://blog.towind.cn/static/ccefc8831b471d1f0241ee582c3a404c/banner.png" length="2041610" type="image/png"/><content:encoded><![CDATA[
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Lolipop's Studio | RSS Feed]]></title><description><![CDATA[Homepage and blog of Lolipop, share my thoughts about software development & AI technology.]]></description><link>https://blog.towind.cn</link><generator>GatsbyJS</generator><lastBuildDate>Tue, 08 Dec 2026 06:25:23 GMT</lastBuildDate><item><title><![CDATA[我是如何使用 ChatGPT 生成令我满意的 AI 照片的]]></title><description><![CDATA[介绍我自己，不知道从何时起染上了互联网屯屯鼠癖，喜好将遇到的好看插画与摄影作品存储下来，上传到云盘。虽则自己几乎不会再回头欣赏自己存过的图片，但只是下载、保存这个过程，以及过程中映入眼帘的片刻关于美的阐释，就足以让我感到喜悦了。而正因为时时刻刻都有新的“松果”等我搬到“树洞”里去，我也就能够每天都感受到类似的期待与惊喜。 2026 年真可谓 AI 进步幅度最大的一年，以 ChatGPT…]]></description><link>https://blog.towind.cn/posts/ai-generate-photos-with-chatgpt/</link><guid isPermaLink="false">ai-generate-photos-with-chatgpt</guid><category><![CDATA[人工智能]]></category><pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate><enclosure url="https://blog.towind.cn/static/ccefc8831b471d1f0241ee582c3a404c/banner.png" length="2041610" type="image/png"/><content:encoded><![CDATA[
 介绍我自己，不知道从何时起染上了互联网屯屯鼠癖，喜好将遇到的好看插画与摄影作品存储下来，上传到云盘。虽则自己几乎不会再回头欣赏自己存过的图片，但只是下载、保存这个过程，以及过程中映入眼帘的片刻关于美的阐释，就足以让我感到喜悦了。而正因为时时刻刻都有新的“松果”等我搬到“树洞”里去，我也就能够每天都感受到类似的期待与惊喜。
 
 2026 年真可谓 AI 进步幅度最大的一年，以 ChatGPT 为首的图片生成模型的能力已经抵达了我的审美舒适区，最近的闲暇时间，我就热衷于研究图片生成技术，看看怎样能得到我满意的生成结果。
@@ -7817,7 +7817,9 @@ FF14 账号的注册，游戏的激活和游玩时间的充值等操作都在 [M
 
 ![注册 SE 账号](./ffxiv-global/register.png)
 
-强烈建议将注册时填写的信息（如姓名、住址等）记录下来放置到网盘备份，未来如果遇到意外问题时，可以在验证真实身份时使用。虽然我至今还没有用上，但这确实是兜底的账号财产保护措施。
+**强烈建议**将注册时填写的一切信息（如姓名、住址等）记录下来放置到网盘备份，未来如果遇到意外情况时，可以在验证真实身份时使用。虽然我至今还没有用上，但这确实是兜底的账号财产保护措施。
+
+另外**更加强烈建议**为自己的账号设置[双因素验证](#双因素验证)，以免因为不慎访问钓鱼网站，输入自己账密导致账号被盗。
 
 ## 激活试玩账号
 
@@ -7967,6 +7969,18 @@ FFXIVQuickLauncher 内置了 Dalamud 卫月插件加载器，未来如果需要�
 
 下面是一些我的理解与配置，应该能带给你一些有益的启发。
 
+### 双因素验证
+
+如果你并非定居在日本，没有手段证明自己的身份信息或居住地址，那么为账号设置**双因素验证（Two-Factor Authentication）**保护是非常、非常重要的。我认识的朋友就已经有 3 人次因为账号被盗，面临难以找回的窘境了。
+
+![FUCK 钓鱼盗号狗](./ffxiv-global/my-poor-friends.png)
+
+碰到这样的问题恐怕很难通过官方客服找回账号，越南的一位朋友就认了命，丢掉了自己几千小时心血的账号，重开了小号。这是实打实令人痛心疾首的教训。
+
+因此，如果你对自己的账号财产爱惜有加，请务必、务必为自己的账号设置双因素验证保护。
+
+如果你使用 FFXIVQuickLauncher 启动游戏，在设置双因素验证后，需要在设置界面开启相应配置，以便于启动器在登录游戏时弹出双因素验证码输入框。
+
 ### 队伍交流
 
 在国际服不可避免匹配到使用不同语言的外国友人，理解队友在说什么有时候很重要（更多时候不重要）。我使用了卫月插件 [Chat Translated](https://github.com/kelvin124124/ChatTranslated)，支持将聊天内容翻译后的结果直接显示在聊天框中。
@@ -8113,7 +8127,7 @@ FF14 提供了招募板功能，让大家能方便地加入并练习自己想打
 - **解禁跨职业装备幻化。** 也就是说白魔法师可以一只手持短杖，另一只手持盾牌来 cos 牧师了！咳咳，主要是服饰装扮不再局限于本职业可用的装备了，这大大提升了时尚搭配的自由度，对于以人物美型为重要卖点的 FF14 来说，堪称史诗级更新。未来要是把幻化柜升级成手游版本的图鉴模式就完美了，800 个格子对于光之收藏家们来说还是太少了。
 
 我仍然对 FF14 的未来保持乐观，期待 8.0 的大版本更新能重振荣光，带来更多有趣的内容吧。
-]]></content:encoded><atom:updated>2026-11-18T00:00:00.000Z</atom:updated></item><item><title><![CDATA[从同步 QQ 空间说说到前端呈现，我都做了些啥]]></title><description><![CDATA[最近在捣腾我的 Timeline 时间线项目，希望将我在不同平台上的发言和活跃记录同步过来，在独立的站点上按照创建时间倒序呈现。 过去，我尝试把这个想法放到 Telegram 上实现，把发言和记录同步到我的频道上。但是格式转换的繁杂以及自由度上的限制让我大费周章，加之增量开设的同步内容会以消息的方式一条一条添加到末尾，无法按时间排序，最终我放弃了这个方案。
+]]></content:encoded><atom:updated>2026-12-08T00:00:00.000Z</atom:updated></item><item><title><![CDATA[从同步 QQ 空间说说到前端呈现，我都做了些啥]]></title><description><![CDATA[最近在捣腾我的 Timeline 时间线项目，希望将我在不同平台上的发言和活跃记录同步过来，在独立的站点上按照创建时间倒序呈现。 过去，我尝试把这个想法放到 Telegram 上实现，把发言和记录同步到我的频道上。但是格式转换的繁杂以及自由度上的限制让我大费周章，加之增量开设的同步内容会以消息的方式一条一条添加到末尾，无法按时间排序，最终我放弃了这个方案。
 
 言归正传，在项目开发的过程中…]]></description><link>https://blog.towind.cn/posts/sync-qzone-talks/</link><guid isPermaLink="false">sync-qzone-talks</guid><category><![CDATA[软件开发]]></category><pubDate>Thu, 17 Oct 2024 00:00:00 GMT</pubDate><enclosure url="https://blog.towind.cn/static/2f061fb5ccdda95d35f57af831baa5fb/banner.jpg" length="211025" type="image/jpeg"/><content:encoded><![CDATA[
 最近在捣腾我的 Timeline 时间线项目，希望将我在不同平台上的发言和活跃记录同步过来，在独立的站点上按照创建时间倒序呈现。
